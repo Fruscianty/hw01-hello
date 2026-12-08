@@ -1,7 +1,7 @@
 # hw01-hello
 homework1
 
-V26.14.0
+v26.14.0
 
 git version 2.56.1.windows.2
 
